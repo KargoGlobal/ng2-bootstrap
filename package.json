@@ -53,13 +53,13 @@
     "moment": "2.14.1"
   },
   "peerDependencies": {
-    "@angular/common": "2.0.0-rc.4",
+    "@angular/common": "20.3.25",
     "@angular/compiler": "2.0.0-rc.4",
     "@angular/core": "2.0.0-rc.4",
     "@angular/forms": "0.2.0"
   },
   "devDependencies": {
-    "@angular/common": "2.0.0-rc.4",
+    "@angular/common": "20.3.25",
     "@angular/compiler": "2.0.0-rc.4",
     "@angular/core": "2.0.0-rc.4",
     "@angular/forms": "0.2.0",
